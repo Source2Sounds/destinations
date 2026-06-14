@@ -1,0 +1,110 @@
+{
+  "cli": "Source2Viewer-CLI",
+  "collision_policy": "suffix",
+  "game": {
+    "description": "Destinations Sound Files",
+    "install_names": [
+      "Destinations"
+    ],
+    "slug": "destinations",
+    "title": "Destinations"
+  },
+  "generated_at": "2026-06-14T01:17:39.659946+00:00",
+  "include_maps": true,
+  "install": {
+    "directory": "Destinations",
+    "steam_common_folder": "<local Steam common folder>"
+  },
+  "primary_only": true,
+  "totals": {
+    "collisions": 0,
+    "duplicates": 1,
+    "written": 505
+  },
+  "vpks": [
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/core/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 23
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/steamtours/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 205
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/steamtours_addons/cannon_wars/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 24
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/steamtours_addons/clockwork_ruins/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 8
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/steamtours_addons/english_church/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 33
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/steamtours_addons/jam_session/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 40
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/steamtours_addons/la_pedrera/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 1
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/steamtours_addons/mars/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 39
+    },
+    {
+      "collisions": 0,
+      "duplicates": 1,
+      "path": "game/steamtours_addons/seadocks/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 98
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/steamtours_addons/towerbridge/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 24
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/steamtours_addons/valvelobby/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 10
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/vr_forward/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 0
+    }
+  ]
+}
